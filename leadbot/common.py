@@ -26,9 +26,11 @@ OUTREACH_CSV = DATA_DIR / "outreach.csv"
 
 def setup_logging(name: str) -> logging.Logger:
     # Line-buffer stdout so progress shows up in the VS Code terminal in real
-    # time instead of arriving in a delayed burst.
+    # time instead of arriving in a delayed burst, and force UTF-8: Windows
+    # defaults stdout to cp1252, which raises UnicodeEncodeError on the umlauts,
+    # accents and Greek in European business names and drops the log line.
     try:
-        sys.stdout.reconfigure(line_buffering=True)
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace", line_buffering=True)
     except (AttributeError, ValueError):
         pass
     logging.basicConfig(
