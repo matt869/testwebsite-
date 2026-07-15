@@ -310,7 +310,9 @@ class Runner:
         except Exception as exc:  # never let the xlsx step mask a finished run
             log.error("could not write %s: %s", self.xlsx_path, exc)
         log.info(
-            "finalize: %d businesses scraped, %d emails found", self.businesses, self.emails_found
+            "finalize: this run %d businesses / %d emails  |  TOTAL %d businesses / %d unique emails",
+            self.businesses, self.emails_found,
+            len(self.scraped_domains), len(self.seen_emails),
         )
         log.info("  leads:    %s", self.leads_csv)
         log.info("  excel:    %s", self.xlsx_path)
@@ -512,10 +514,14 @@ def run(
                     runner.write(row)
                     processed += 1
                     done += 1
+                    # Report the CUMULATIVE totals, not this process's counters:
+                    # the run gets restarted often, and a per-process count
+                    # resets to zero every time and reads as "it started over".
                     log.info(
-                        "[%d/%d] %s -> %s  (%d email(s) | run total: %d businesses, %d emails)",
+                        "[%d/%d] %s -> %s  (%d email(s) | TOTAL: %d businesses, %d emails)",
                         done, total, row["domain"], row["best_email"] or "(no email)",
-                        int(row["email_count"] or 0), runner.businesses, runner.emails_found,
+                        int(row["email_count"] or 0),
+                        len(runner.scraped_domains), len(runner.seen_emails),
                     )
 
             if not capped:
