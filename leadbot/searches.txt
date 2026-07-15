@@ -1,0 +1,1093 @@
+# One search per line as "niche|city|state".  (For non-US cities the 3rd
+# field is the country — a label; the OSM query matches on the city name.)
+# Blank lines and lines starting with # are ignored.
+#
+# --source osm returns ALL matching businesses with a website (no cap).
+# Niches map to OSM tags (see NICHE_TAGS in osm.py). Coverage is best for
+# these physical/local categories. Add/remove freely.
+# NOTE: cities whose name equals a state/region (New York, Washington,
+# Luxembourg) are omitted — the area query over-matches and times out.
+
+# ============================ USA ============================
+restaurant|Los Angeles|CA
+cafe|Los Angeles|CA
+bar|Los Angeles|CA
+fast food|Los Angeles|CA
+bakery|Los Angeles|CA
+hotel|Los Angeles|CA
+restaurant|Chicago|IL
+cafe|Chicago|IL
+bar|Chicago|IL
+fast food|Chicago|IL
+bakery|Chicago|IL
+hotel|Chicago|IL
+restaurant|Houston|TX
+cafe|Houston|TX
+bar|Houston|TX
+fast food|Houston|TX
+bakery|Houston|TX
+hotel|Houston|TX
+restaurant|Phoenix|AZ
+cafe|Phoenix|AZ
+bar|Phoenix|AZ
+fast food|Phoenix|AZ
+bakery|Phoenix|AZ
+hotel|Phoenix|AZ
+restaurant|Philadelphia|PA
+cafe|Philadelphia|PA
+bar|Philadelphia|PA
+fast food|Philadelphia|PA
+bakery|Philadelphia|PA
+hotel|Philadelphia|PA
+restaurant|San Antonio|TX
+cafe|San Antonio|TX
+bar|San Antonio|TX
+fast food|San Antonio|TX
+bakery|San Antonio|TX
+hotel|San Antonio|TX
+restaurant|San Diego|CA
+cafe|San Diego|CA
+bar|San Diego|CA
+fast food|San Diego|CA
+bakery|San Diego|CA
+hotel|San Diego|CA
+restaurant|Dallas|TX
+cafe|Dallas|TX
+bar|Dallas|TX
+fast food|Dallas|TX
+bakery|Dallas|TX
+hotel|Dallas|TX
+restaurant|Austin|TX
+cafe|Austin|TX
+bar|Austin|TX
+fast food|Austin|TX
+bakery|Austin|TX
+hotel|Austin|TX
+restaurant|San Jose|CA
+cafe|San Jose|CA
+bar|San Jose|CA
+fast food|San Jose|CA
+bakery|San Jose|CA
+hotel|San Jose|CA
+restaurant|San Francisco|CA
+cafe|San Francisco|CA
+bar|San Francisco|CA
+fast food|San Francisco|CA
+bakery|San Francisco|CA
+hotel|San Francisco|CA
+restaurant|Seattle|WA
+cafe|Seattle|WA
+bar|Seattle|WA
+fast food|Seattle|WA
+bakery|Seattle|WA
+hotel|Seattle|WA
+restaurant|Denver|CO
+cafe|Denver|CO
+bar|Denver|CO
+fast food|Denver|CO
+bakery|Denver|CO
+hotel|Denver|CO
+restaurant|Nashville|TN
+cafe|Nashville|TN
+bar|Nashville|TN
+fast food|Nashville|TN
+bakery|Nashville|TN
+hotel|Nashville|TN
+restaurant|Boston|MA
+cafe|Boston|MA
+bar|Boston|MA
+fast food|Boston|MA
+bakery|Boston|MA
+hotel|Boston|MA
+restaurant|Portland|OR
+cafe|Portland|OR
+bar|Portland|OR
+fast food|Portland|OR
+bakery|Portland|OR
+hotel|Portland|OR
+restaurant|Las Vegas|NV
+cafe|Las Vegas|NV
+bar|Las Vegas|NV
+fast food|Las Vegas|NV
+bakery|Las Vegas|NV
+hotel|Las Vegas|NV
+restaurant|Miami|FL
+cafe|Miami|FL
+bar|Miami|FL
+fast food|Miami|FL
+bakery|Miami|FL
+hotel|Miami|FL
+restaurant|Atlanta|GA
+cafe|Atlanta|GA
+bar|Atlanta|GA
+fast food|Atlanta|GA
+bakery|Atlanta|GA
+hotel|Atlanta|GA
+restaurant|Minneapolis|MN
+cafe|Minneapolis|MN
+bar|Minneapolis|MN
+fast food|Minneapolis|MN
+bakery|Minneapolis|MN
+hotel|Minneapolis|MN
+restaurant|New Orleans|LA
+cafe|New Orleans|LA
+bar|New Orleans|LA
+fast food|New Orleans|LA
+bakery|New Orleans|LA
+hotel|New Orleans|LA
+restaurant|Pittsburgh|PA
+cafe|Pittsburgh|PA
+bar|Pittsburgh|PA
+fast food|Pittsburgh|PA
+bakery|Pittsburgh|PA
+hotel|Pittsburgh|PA
+restaurant|Orlando|FL
+cafe|Orlando|FL
+bar|Orlando|FL
+fast food|Orlando|FL
+bakery|Orlando|FL
+hotel|Orlando|FL
+restaurant|Tampa|FL
+cafe|Tampa|FL
+bar|Tampa|FL
+fast food|Tampa|FL
+bakery|Tampa|FL
+hotel|Tampa|FL
+restaurant|Charlotte|NC
+cafe|Charlotte|NC
+bar|Charlotte|NC
+fast food|Charlotte|NC
+bakery|Charlotte|NC
+hotel|Charlotte|NC
+restaurant|Columbus|OH
+cafe|Columbus|OH
+bar|Columbus|OH
+fast food|Columbus|OH
+bakery|Columbus|OH
+hotel|Columbus|OH
+restaurant|Indianapolis|IN
+cafe|Indianapolis|IN
+bar|Indianapolis|IN
+fast food|Indianapolis|IN
+bakery|Indianapolis|IN
+hotel|Indianapolis|IN
+restaurant|Kansas City|MO
+cafe|Kansas City|MO
+bar|Kansas City|MO
+fast food|Kansas City|MO
+bakery|Kansas City|MO
+hotel|Kansas City|MO
+restaurant|Salt Lake City|UT
+cafe|Salt Lake City|UT
+bar|Salt Lake City|UT
+fast food|Salt Lake City|UT
+bakery|Salt Lake City|UT
+hotel|Salt Lake City|UT
+restaurant|Sacramento|CA
+cafe|Sacramento|CA
+bar|Sacramento|CA
+fast food|Sacramento|CA
+bakery|Sacramento|CA
+hotel|Sacramento|CA
+
+# ==================== Austria ====================
+restaurant|Vienna|Austria
+cafe|Vienna|Austria
+bar|Vienna|Austria
+fast food|Vienna|Austria
+bakery|Vienna|Austria
+hotel|Vienna|Austria
+restaurant|Graz|Austria
+cafe|Graz|Austria
+bar|Graz|Austria
+fast food|Graz|Austria
+bakery|Graz|Austria
+hotel|Graz|Austria
+restaurant|Linz|Austria
+cafe|Linz|Austria
+bar|Linz|Austria
+fast food|Linz|Austria
+bakery|Linz|Austria
+hotel|Linz|Austria
+restaurant|Salzburg|Austria
+cafe|Salzburg|Austria
+bar|Salzburg|Austria
+fast food|Salzburg|Austria
+bakery|Salzburg|Austria
+hotel|Salzburg|Austria
+restaurant|Innsbruck|Austria
+cafe|Innsbruck|Austria
+bar|Innsbruck|Austria
+fast food|Innsbruck|Austria
+bakery|Innsbruck|Austria
+hotel|Innsbruck|Austria
+restaurant|Klagenfurt|Austria
+cafe|Klagenfurt|Austria
+bar|Klagenfurt|Austria
+fast food|Klagenfurt|Austria
+bakery|Klagenfurt|Austria
+hotel|Klagenfurt|Austria
+restaurant|Villach|Austria
+cafe|Villach|Austria
+bar|Villach|Austria
+fast food|Villach|Austria
+bakery|Villach|Austria
+hotel|Villach|Austria
+restaurant|Wels|Austria
+cafe|Wels|Austria
+bar|Wels|Austria
+fast food|Wels|Austria
+bakery|Wels|Austria
+hotel|Wels|Austria
+
+# ==================== Germany ====================
+restaurant|Berlin|Germany
+cafe|Berlin|Germany
+bar|Berlin|Germany
+fast food|Berlin|Germany
+bakery|Berlin|Germany
+hotel|Berlin|Germany
+restaurant|Munich|Germany
+cafe|Munich|Germany
+bar|Munich|Germany
+fast food|Munich|Germany
+bakery|Munich|Germany
+hotel|Munich|Germany
+restaurant|Hamburg|Germany
+cafe|Hamburg|Germany
+bar|Hamburg|Germany
+fast food|Hamburg|Germany
+bakery|Hamburg|Germany
+hotel|Hamburg|Germany
+restaurant|Cologne|Germany
+cafe|Cologne|Germany
+bar|Cologne|Germany
+fast food|Cologne|Germany
+bakery|Cologne|Germany
+hotel|Cologne|Germany
+restaurant|Frankfurt|Germany
+cafe|Frankfurt|Germany
+bar|Frankfurt|Germany
+fast food|Frankfurt|Germany
+bakery|Frankfurt|Germany
+hotel|Frankfurt|Germany
+restaurant|Stuttgart|Germany
+cafe|Stuttgart|Germany
+bar|Stuttgart|Germany
+fast food|Stuttgart|Germany
+bakery|Stuttgart|Germany
+hotel|Stuttgart|Germany
+restaurant|Dusseldorf|Germany
+cafe|Dusseldorf|Germany
+bar|Dusseldorf|Germany
+fast food|Dusseldorf|Germany
+bakery|Dusseldorf|Germany
+hotel|Dusseldorf|Germany
+restaurant|Leipzig|Germany
+cafe|Leipzig|Germany
+bar|Leipzig|Germany
+fast food|Leipzig|Germany
+bakery|Leipzig|Germany
+hotel|Leipzig|Germany
+restaurant|Dresden|Germany
+cafe|Dresden|Germany
+bar|Dresden|Germany
+fast food|Dresden|Germany
+bakery|Dresden|Germany
+hotel|Dresden|Germany
+restaurant|Nuremberg|Germany
+cafe|Nuremberg|Germany
+bar|Nuremberg|Germany
+fast food|Nuremberg|Germany
+bakery|Nuremberg|Germany
+hotel|Nuremberg|Germany
+
+# ==================== France ====================
+restaurant|Paris|France
+cafe|Paris|France
+bar|Paris|France
+fast food|Paris|France
+bakery|Paris|France
+hotel|Paris|France
+restaurant|Marseille|France
+cafe|Marseille|France
+bar|Marseille|France
+fast food|Marseille|France
+bakery|Marseille|France
+hotel|Marseille|France
+restaurant|Lyon|France
+cafe|Lyon|France
+bar|Lyon|France
+fast food|Lyon|France
+bakery|Lyon|France
+hotel|Lyon|France
+restaurant|Toulouse|France
+cafe|Toulouse|France
+bar|Toulouse|France
+fast food|Toulouse|France
+bakery|Toulouse|France
+hotel|Toulouse|France
+restaurant|Nice|France
+cafe|Nice|France
+bar|Nice|France
+fast food|Nice|France
+bakery|Nice|France
+hotel|Nice|France
+restaurant|Bordeaux|France
+cafe|Bordeaux|France
+bar|Bordeaux|France
+fast food|Bordeaux|France
+bakery|Bordeaux|France
+hotel|Bordeaux|France
+restaurant|Nantes|France
+cafe|Nantes|France
+bar|Nantes|France
+fast food|Nantes|France
+bakery|Nantes|France
+hotel|Nantes|France
+restaurant|Strasbourg|France
+cafe|Strasbourg|France
+bar|Strasbourg|France
+fast food|Strasbourg|France
+bakery|Strasbourg|France
+hotel|Strasbourg|France
+restaurant|Lille|France
+cafe|Lille|France
+bar|Lille|France
+fast food|Lille|France
+bakery|Lille|France
+hotel|Lille|France
+restaurant|Montpellier|France
+cafe|Montpellier|France
+bar|Montpellier|France
+fast food|Montpellier|France
+bakery|Montpellier|France
+hotel|Montpellier|France
+
+# ==================== UK ====================
+restaurant|London|UK
+cafe|London|UK
+bar|London|UK
+fast food|London|UK
+bakery|London|UK
+hotel|London|UK
+restaurant|Manchester|UK
+cafe|Manchester|UK
+bar|Manchester|UK
+fast food|Manchester|UK
+bakery|Manchester|UK
+hotel|Manchester|UK
+restaurant|Birmingham|UK
+cafe|Birmingham|UK
+bar|Birmingham|UK
+fast food|Birmingham|UK
+bakery|Birmingham|UK
+hotel|Birmingham|UK
+restaurant|Glasgow|UK
+cafe|Glasgow|UK
+bar|Glasgow|UK
+fast food|Glasgow|UK
+bakery|Glasgow|UK
+hotel|Glasgow|UK
+restaurant|Edinburgh|UK
+cafe|Edinburgh|UK
+bar|Edinburgh|UK
+fast food|Edinburgh|UK
+bakery|Edinburgh|UK
+hotel|Edinburgh|UK
+restaurant|Liverpool|UK
+cafe|Liverpool|UK
+bar|Liverpool|UK
+fast food|Liverpool|UK
+bakery|Liverpool|UK
+hotel|Liverpool|UK
+restaurant|Bristol|UK
+cafe|Bristol|UK
+bar|Bristol|UK
+fast food|Bristol|UK
+bakery|Bristol|UK
+hotel|Bristol|UK
+restaurant|Leeds|UK
+cafe|Leeds|UK
+bar|Leeds|UK
+fast food|Leeds|UK
+bakery|Leeds|UK
+hotel|Leeds|UK
+restaurant|Cardiff|UK
+cafe|Cardiff|UK
+bar|Cardiff|UK
+fast food|Cardiff|UK
+bakery|Cardiff|UK
+hotel|Cardiff|UK
+restaurant|Belfast|UK
+cafe|Belfast|UK
+bar|Belfast|UK
+fast food|Belfast|UK
+bakery|Belfast|UK
+hotel|Belfast|UK
+
+# ==================== Italy ====================
+restaurant|Rome|Italy
+cafe|Rome|Italy
+bar|Rome|Italy
+fast food|Rome|Italy
+bakery|Rome|Italy
+hotel|Rome|Italy
+restaurant|Milan|Italy
+cafe|Milan|Italy
+bar|Milan|Italy
+fast food|Milan|Italy
+bakery|Milan|Italy
+hotel|Milan|Italy
+restaurant|Naples|Italy
+cafe|Naples|Italy
+bar|Naples|Italy
+fast food|Naples|Italy
+bakery|Naples|Italy
+hotel|Naples|Italy
+restaurant|Turin|Italy
+cafe|Turin|Italy
+bar|Turin|Italy
+fast food|Turin|Italy
+bakery|Turin|Italy
+hotel|Turin|Italy
+restaurant|Florence|Italy
+cafe|Florence|Italy
+bar|Florence|Italy
+fast food|Florence|Italy
+bakery|Florence|Italy
+hotel|Florence|Italy
+restaurant|Bologna|Italy
+cafe|Bologna|Italy
+bar|Bologna|Italy
+fast food|Bologna|Italy
+bakery|Bologna|Italy
+hotel|Bologna|Italy
+restaurant|Venice|Italy
+cafe|Venice|Italy
+bar|Venice|Italy
+fast food|Venice|Italy
+bakery|Venice|Italy
+hotel|Venice|Italy
+restaurant|Genoa|Italy
+cafe|Genoa|Italy
+bar|Genoa|Italy
+fast food|Genoa|Italy
+bakery|Genoa|Italy
+hotel|Genoa|Italy
+restaurant|Verona|Italy
+cafe|Verona|Italy
+bar|Verona|Italy
+fast food|Verona|Italy
+bakery|Verona|Italy
+hotel|Verona|Italy
+restaurant|Palermo|Italy
+cafe|Palermo|Italy
+bar|Palermo|Italy
+fast food|Palermo|Italy
+bakery|Palermo|Italy
+hotel|Palermo|Italy
+
+# ==================== Spain ====================
+restaurant|Madrid|Spain
+cafe|Madrid|Spain
+bar|Madrid|Spain
+fast food|Madrid|Spain
+bakery|Madrid|Spain
+hotel|Madrid|Spain
+restaurant|Barcelona|Spain
+cafe|Barcelona|Spain
+bar|Barcelona|Spain
+fast food|Barcelona|Spain
+bakery|Barcelona|Spain
+hotel|Barcelona|Spain
+restaurant|Valencia|Spain
+cafe|Valencia|Spain
+bar|Valencia|Spain
+fast food|Valencia|Spain
+bakery|Valencia|Spain
+hotel|Valencia|Spain
+restaurant|Seville|Spain
+cafe|Seville|Spain
+bar|Seville|Spain
+fast food|Seville|Spain
+bakery|Seville|Spain
+hotel|Seville|Spain
+restaurant|Bilbao|Spain
+cafe|Bilbao|Spain
+bar|Bilbao|Spain
+fast food|Bilbao|Spain
+bakery|Bilbao|Spain
+hotel|Bilbao|Spain
+restaurant|Malaga|Spain
+cafe|Malaga|Spain
+bar|Malaga|Spain
+fast food|Malaga|Spain
+bakery|Malaga|Spain
+hotel|Malaga|Spain
+restaurant|Zaragoza|Spain
+cafe|Zaragoza|Spain
+bar|Zaragoza|Spain
+fast food|Zaragoza|Spain
+bakery|Zaragoza|Spain
+hotel|Zaragoza|Spain
+restaurant|Granada|Spain
+cafe|Granada|Spain
+bar|Granada|Spain
+fast food|Granada|Spain
+bakery|Granada|Spain
+hotel|Granada|Spain
+
+# ==================== Netherlands ====================
+restaurant|Amsterdam|Netherlands
+cafe|Amsterdam|Netherlands
+bar|Amsterdam|Netherlands
+fast food|Amsterdam|Netherlands
+bakery|Amsterdam|Netherlands
+hotel|Amsterdam|Netherlands
+restaurant|Rotterdam|Netherlands
+cafe|Rotterdam|Netherlands
+bar|Rotterdam|Netherlands
+fast food|Rotterdam|Netherlands
+bakery|Rotterdam|Netherlands
+hotel|Rotterdam|Netherlands
+restaurant|The Hague|Netherlands
+cafe|The Hague|Netherlands
+bar|The Hague|Netherlands
+fast food|The Hague|Netherlands
+bakery|The Hague|Netherlands
+hotel|The Hague|Netherlands
+restaurant|Utrecht|Netherlands
+cafe|Utrecht|Netherlands
+bar|Utrecht|Netherlands
+fast food|Utrecht|Netherlands
+bakery|Utrecht|Netherlands
+hotel|Utrecht|Netherlands
+restaurant|Eindhoven|Netherlands
+cafe|Eindhoven|Netherlands
+bar|Eindhoven|Netherlands
+fast food|Eindhoven|Netherlands
+bakery|Eindhoven|Netherlands
+hotel|Eindhoven|Netherlands
+restaurant|Groningen|Netherlands
+cafe|Groningen|Netherlands
+bar|Groningen|Netherlands
+fast food|Groningen|Netherlands
+bakery|Groningen|Netherlands
+hotel|Groningen|Netherlands
+
+# ==================== Belgium ====================
+restaurant|Brussels|Belgium
+cafe|Brussels|Belgium
+bar|Brussels|Belgium
+fast food|Brussels|Belgium
+bakery|Brussels|Belgium
+hotel|Brussels|Belgium
+restaurant|Antwerp|Belgium
+cafe|Antwerp|Belgium
+bar|Antwerp|Belgium
+fast food|Antwerp|Belgium
+bakery|Antwerp|Belgium
+hotel|Antwerp|Belgium
+restaurant|Ghent|Belgium
+cafe|Ghent|Belgium
+bar|Ghent|Belgium
+fast food|Ghent|Belgium
+bakery|Ghent|Belgium
+hotel|Ghent|Belgium
+restaurant|Bruges|Belgium
+cafe|Bruges|Belgium
+bar|Bruges|Belgium
+fast food|Bruges|Belgium
+bakery|Bruges|Belgium
+hotel|Bruges|Belgium
+restaurant|Liege|Belgium
+cafe|Liege|Belgium
+bar|Liege|Belgium
+fast food|Liege|Belgium
+bakery|Liege|Belgium
+hotel|Liege|Belgium
+
+# ==================== Switzerland ====================
+restaurant|Zurich|Switzerland
+cafe|Zurich|Switzerland
+bar|Zurich|Switzerland
+fast food|Zurich|Switzerland
+bakery|Zurich|Switzerland
+hotel|Zurich|Switzerland
+restaurant|Geneva|Switzerland
+cafe|Geneva|Switzerland
+bar|Geneva|Switzerland
+fast food|Geneva|Switzerland
+bakery|Geneva|Switzerland
+hotel|Geneva|Switzerland
+restaurant|Basel|Switzerland
+cafe|Basel|Switzerland
+bar|Basel|Switzerland
+fast food|Basel|Switzerland
+bakery|Basel|Switzerland
+hotel|Basel|Switzerland
+restaurant|Bern|Switzerland
+cafe|Bern|Switzerland
+bar|Bern|Switzerland
+fast food|Bern|Switzerland
+bakery|Bern|Switzerland
+hotel|Bern|Switzerland
+restaurant|Lausanne|Switzerland
+cafe|Lausanne|Switzerland
+bar|Lausanne|Switzerland
+fast food|Lausanne|Switzerland
+bakery|Lausanne|Switzerland
+hotel|Lausanne|Switzerland
+restaurant|Lucerne|Switzerland
+cafe|Lucerne|Switzerland
+bar|Lucerne|Switzerland
+fast food|Lucerne|Switzerland
+bakery|Lucerne|Switzerland
+hotel|Lucerne|Switzerland
+
+# ==================== Portugal ====================
+restaurant|Lisbon|Portugal
+cafe|Lisbon|Portugal
+bar|Lisbon|Portugal
+fast food|Lisbon|Portugal
+bakery|Lisbon|Portugal
+hotel|Lisbon|Portugal
+restaurant|Porto|Portugal
+cafe|Porto|Portugal
+bar|Porto|Portugal
+fast food|Porto|Portugal
+bakery|Porto|Portugal
+hotel|Porto|Portugal
+restaurant|Braga|Portugal
+cafe|Braga|Portugal
+bar|Braga|Portugal
+fast food|Braga|Portugal
+bakery|Braga|Portugal
+hotel|Braga|Portugal
+restaurant|Coimbra|Portugal
+cafe|Coimbra|Portugal
+bar|Coimbra|Portugal
+fast food|Coimbra|Portugal
+bakery|Coimbra|Portugal
+hotel|Coimbra|Portugal
+
+# ==================== Ireland ====================
+restaurant|Dublin|Ireland
+cafe|Dublin|Ireland
+bar|Dublin|Ireland
+fast food|Dublin|Ireland
+bakery|Dublin|Ireland
+hotel|Dublin|Ireland
+restaurant|Cork|Ireland
+cafe|Cork|Ireland
+bar|Cork|Ireland
+fast food|Cork|Ireland
+bakery|Cork|Ireland
+hotel|Cork|Ireland
+restaurant|Galway|Ireland
+cafe|Galway|Ireland
+bar|Galway|Ireland
+fast food|Galway|Ireland
+bakery|Galway|Ireland
+hotel|Galway|Ireland
+restaurant|Limerick|Ireland
+cafe|Limerick|Ireland
+bar|Limerick|Ireland
+fast food|Limerick|Ireland
+bakery|Limerick|Ireland
+hotel|Limerick|Ireland
+
+# ==================== Sweden ====================
+restaurant|Stockholm|Sweden
+cafe|Stockholm|Sweden
+bar|Stockholm|Sweden
+fast food|Stockholm|Sweden
+bakery|Stockholm|Sweden
+hotel|Stockholm|Sweden
+restaurant|Gothenburg|Sweden
+cafe|Gothenburg|Sweden
+bar|Gothenburg|Sweden
+fast food|Gothenburg|Sweden
+bakery|Gothenburg|Sweden
+hotel|Gothenburg|Sweden
+restaurant|Malmo|Sweden
+cafe|Malmo|Sweden
+bar|Malmo|Sweden
+fast food|Malmo|Sweden
+bakery|Malmo|Sweden
+hotel|Malmo|Sweden
+restaurant|Uppsala|Sweden
+cafe|Uppsala|Sweden
+bar|Uppsala|Sweden
+fast food|Uppsala|Sweden
+bakery|Uppsala|Sweden
+hotel|Uppsala|Sweden
+
+# ==================== Norway ====================
+restaurant|Oslo|Norway
+cafe|Oslo|Norway
+bar|Oslo|Norway
+fast food|Oslo|Norway
+bakery|Oslo|Norway
+hotel|Oslo|Norway
+restaurant|Bergen|Norway
+cafe|Bergen|Norway
+bar|Bergen|Norway
+fast food|Bergen|Norway
+bakery|Bergen|Norway
+hotel|Bergen|Norway
+restaurant|Trondheim|Norway
+cafe|Trondheim|Norway
+bar|Trondheim|Norway
+fast food|Trondheim|Norway
+bakery|Trondheim|Norway
+hotel|Trondheim|Norway
+restaurant|Stavanger|Norway
+cafe|Stavanger|Norway
+bar|Stavanger|Norway
+fast food|Stavanger|Norway
+bakery|Stavanger|Norway
+hotel|Stavanger|Norway
+
+# ==================== Denmark ====================
+restaurant|Copenhagen|Denmark
+cafe|Copenhagen|Denmark
+bar|Copenhagen|Denmark
+fast food|Copenhagen|Denmark
+bakery|Copenhagen|Denmark
+hotel|Copenhagen|Denmark
+restaurant|Aarhus|Denmark
+cafe|Aarhus|Denmark
+bar|Aarhus|Denmark
+fast food|Aarhus|Denmark
+bakery|Aarhus|Denmark
+hotel|Aarhus|Denmark
+restaurant|Odense|Denmark
+cafe|Odense|Denmark
+bar|Odense|Denmark
+fast food|Odense|Denmark
+bakery|Odense|Denmark
+hotel|Odense|Denmark
+restaurant|Aalborg|Denmark
+cafe|Aalborg|Denmark
+bar|Aalborg|Denmark
+fast food|Aalborg|Denmark
+bakery|Aalborg|Denmark
+hotel|Aalborg|Denmark
+
+# ==================== Finland ====================
+restaurant|Helsinki|Finland
+cafe|Helsinki|Finland
+bar|Helsinki|Finland
+fast food|Helsinki|Finland
+bakery|Helsinki|Finland
+hotel|Helsinki|Finland
+restaurant|Tampere|Finland
+cafe|Tampere|Finland
+bar|Tampere|Finland
+fast food|Tampere|Finland
+bakery|Tampere|Finland
+hotel|Tampere|Finland
+restaurant|Turku|Finland
+cafe|Turku|Finland
+bar|Turku|Finland
+fast food|Turku|Finland
+bakery|Turku|Finland
+hotel|Turku|Finland
+restaurant|Espoo|Finland
+cafe|Espoo|Finland
+bar|Espoo|Finland
+fast food|Espoo|Finland
+bakery|Espoo|Finland
+hotel|Espoo|Finland
+
+# ==================== Poland ====================
+restaurant|Warsaw|Poland
+cafe|Warsaw|Poland
+bar|Warsaw|Poland
+fast food|Warsaw|Poland
+bakery|Warsaw|Poland
+hotel|Warsaw|Poland
+restaurant|Krakow|Poland
+cafe|Krakow|Poland
+bar|Krakow|Poland
+fast food|Krakow|Poland
+bakery|Krakow|Poland
+hotel|Krakow|Poland
+restaurant|Wroclaw|Poland
+cafe|Wroclaw|Poland
+bar|Wroclaw|Poland
+fast food|Wroclaw|Poland
+bakery|Wroclaw|Poland
+hotel|Wroclaw|Poland
+restaurant|Gdansk|Poland
+cafe|Gdansk|Poland
+bar|Gdansk|Poland
+fast food|Gdansk|Poland
+bakery|Gdansk|Poland
+hotel|Gdansk|Poland
+restaurant|Poznan|Poland
+cafe|Poznan|Poland
+bar|Poznan|Poland
+fast food|Poznan|Poland
+bakery|Poznan|Poland
+hotel|Poznan|Poland
+restaurant|Lodz|Poland
+cafe|Lodz|Poland
+bar|Lodz|Poland
+fast food|Lodz|Poland
+bakery|Lodz|Poland
+hotel|Lodz|Poland
+
+# ==================== Czechia ====================
+restaurant|Prague|Czechia
+cafe|Prague|Czechia
+bar|Prague|Czechia
+fast food|Prague|Czechia
+bakery|Prague|Czechia
+hotel|Prague|Czechia
+restaurant|Brno|Czechia
+cafe|Brno|Czechia
+bar|Brno|Czechia
+fast food|Brno|Czechia
+bakery|Brno|Czechia
+hotel|Brno|Czechia
+restaurant|Ostrava|Czechia
+cafe|Ostrava|Czechia
+bar|Ostrava|Czechia
+fast food|Ostrava|Czechia
+bakery|Ostrava|Czechia
+hotel|Ostrava|Czechia
+restaurant|Plzen|Czechia
+cafe|Plzen|Czechia
+bar|Plzen|Czechia
+fast food|Plzen|Czechia
+bakery|Plzen|Czechia
+hotel|Plzen|Czechia
+
+# ==================== Hungary ====================
+restaurant|Budapest|Hungary
+cafe|Budapest|Hungary
+bar|Budapest|Hungary
+fast food|Budapest|Hungary
+bakery|Budapest|Hungary
+hotel|Budapest|Hungary
+restaurant|Debrecen|Hungary
+cafe|Debrecen|Hungary
+bar|Debrecen|Hungary
+fast food|Debrecen|Hungary
+bakery|Debrecen|Hungary
+hotel|Debrecen|Hungary
+restaurant|Szeged|Hungary
+cafe|Szeged|Hungary
+bar|Szeged|Hungary
+fast food|Szeged|Hungary
+bakery|Szeged|Hungary
+hotel|Szeged|Hungary
+
+# ==================== Greece ====================
+restaurant|Athens|Greece
+cafe|Athens|Greece
+bar|Athens|Greece
+fast food|Athens|Greece
+bakery|Athens|Greece
+hotel|Athens|Greece
+restaurant|Thessaloniki|Greece
+cafe|Thessaloniki|Greece
+bar|Thessaloniki|Greece
+fast food|Thessaloniki|Greece
+bakery|Thessaloniki|Greece
+hotel|Thessaloniki|Greece
+restaurant|Patras|Greece
+cafe|Patras|Greece
+bar|Patras|Greece
+fast food|Patras|Greece
+bakery|Patras|Greece
+hotel|Patras|Greece
+restaurant|Heraklion|Greece
+cafe|Heraklion|Greece
+bar|Heraklion|Greece
+fast food|Heraklion|Greece
+bakery|Heraklion|Greece
+hotel|Heraklion|Greece
+
+# ==================== Croatia ====================
+restaurant|Zagreb|Croatia
+cafe|Zagreb|Croatia
+bar|Zagreb|Croatia
+fast food|Zagreb|Croatia
+bakery|Zagreb|Croatia
+hotel|Zagreb|Croatia
+restaurant|Split|Croatia
+cafe|Split|Croatia
+bar|Split|Croatia
+fast food|Split|Croatia
+bakery|Split|Croatia
+hotel|Split|Croatia
+restaurant|Rijeka|Croatia
+cafe|Rijeka|Croatia
+bar|Rijeka|Croatia
+fast food|Rijeka|Croatia
+bakery|Rijeka|Croatia
+hotel|Rijeka|Croatia
+restaurant|Dubrovnik|Croatia
+cafe|Dubrovnik|Croatia
+bar|Dubrovnik|Croatia
+fast food|Dubrovnik|Croatia
+bakery|Dubrovnik|Croatia
+hotel|Dubrovnik|Croatia
+
+# ==================== Slovenia ====================
+restaurant|Ljubljana|Slovenia
+cafe|Ljubljana|Slovenia
+bar|Ljubljana|Slovenia
+fast food|Ljubljana|Slovenia
+bakery|Ljubljana|Slovenia
+hotel|Ljubljana|Slovenia
+restaurant|Maribor|Slovenia
+cafe|Maribor|Slovenia
+bar|Maribor|Slovenia
+fast food|Maribor|Slovenia
+bakery|Maribor|Slovenia
+hotel|Maribor|Slovenia
+
+# ==================== Slovakia ====================
+restaurant|Bratislava|Slovakia
+cafe|Bratislava|Slovakia
+bar|Bratislava|Slovakia
+fast food|Bratislava|Slovakia
+bakery|Bratislava|Slovakia
+hotel|Bratislava|Slovakia
+restaurant|Kosice|Slovakia
+cafe|Kosice|Slovakia
+bar|Kosice|Slovakia
+fast food|Kosice|Slovakia
+bakery|Kosice|Slovakia
+hotel|Kosice|Slovakia
+
+# ==================== Romania ====================
+restaurant|Bucharest|Romania
+cafe|Bucharest|Romania
+bar|Bucharest|Romania
+fast food|Bucharest|Romania
+bakery|Bucharest|Romania
+hotel|Bucharest|Romania
+restaurant|Cluj-Napoca|Romania
+cafe|Cluj-Napoca|Romania
+bar|Cluj-Napoca|Romania
+fast food|Cluj-Napoca|Romania
+bakery|Cluj-Napoca|Romania
+hotel|Cluj-Napoca|Romania
+restaurant|Timisoara|Romania
+cafe|Timisoara|Romania
+bar|Timisoara|Romania
+fast food|Timisoara|Romania
+bakery|Timisoara|Romania
+hotel|Timisoara|Romania
+restaurant|Iasi|Romania
+cafe|Iasi|Romania
+bar|Iasi|Romania
+fast food|Iasi|Romania
+bakery|Iasi|Romania
+hotel|Iasi|Romania
+
+# ==================== Bulgaria ====================
+restaurant|Sofia|Bulgaria
+cafe|Sofia|Bulgaria
+bar|Sofia|Bulgaria
+fast food|Sofia|Bulgaria
+bakery|Sofia|Bulgaria
+hotel|Sofia|Bulgaria
+restaurant|Plovdiv|Bulgaria
+cafe|Plovdiv|Bulgaria
+bar|Plovdiv|Bulgaria
+fast food|Plovdiv|Bulgaria
+bakery|Plovdiv|Bulgaria
+hotel|Plovdiv|Bulgaria
+restaurant|Varna|Bulgaria
+cafe|Varna|Bulgaria
+bar|Varna|Bulgaria
+fast food|Varna|Bulgaria
+bakery|Varna|Bulgaria
+hotel|Varna|Bulgaria
+
+# ==================== Estonia ====================
+restaurant|Tallinn|Estonia
+cafe|Tallinn|Estonia
+bar|Tallinn|Estonia
+fast food|Tallinn|Estonia
+bakery|Tallinn|Estonia
+hotel|Tallinn|Estonia
+restaurant|Tartu|Estonia
+cafe|Tartu|Estonia
+bar|Tartu|Estonia
+fast food|Tartu|Estonia
+bakery|Tartu|Estonia
+hotel|Tartu|Estonia
+
+# ==================== Latvia ====================
+restaurant|Riga|Latvia
+cafe|Riga|Latvia
+bar|Riga|Latvia
+fast food|Riga|Latvia
+bakery|Riga|Latvia
+hotel|Riga|Latvia
+
+# ==================== Lithuania ====================
+restaurant|Vilnius|Lithuania
+cafe|Vilnius|Lithuania
+bar|Vilnius|Lithuania
+fast food|Vilnius|Lithuania
+bakery|Vilnius|Lithuania
+hotel|Vilnius|Lithuania
+restaurant|Kaunas|Lithuania
+cafe|Kaunas|Lithuania
+bar|Kaunas|Lithuania
+fast food|Kaunas|Lithuania
+bakery|Kaunas|Lithuania
+hotel|Kaunas|Lithuania
+
+# ==================== Serbia ====================
+restaurant|Belgrade|Serbia
+cafe|Belgrade|Serbia
+bar|Belgrade|Serbia
+fast food|Belgrade|Serbia
+bakery|Belgrade|Serbia
+hotel|Belgrade|Serbia
+restaurant|Novi Sad|Serbia
+cafe|Novi Sad|Serbia
+bar|Novi Sad|Serbia
+fast food|Novi Sad|Serbia
+bakery|Novi Sad|Serbia
+hotel|Novi Sad|Serbia
+
+# ==================== Iceland ====================
+restaurant|Reykjavik|Iceland
+cafe|Reykjavik|Iceland
+bar|Reykjavik|Iceland
+fast food|Reykjavik|Iceland
+bakery|Reykjavik|Iceland
+hotel|Reykjavik|Iceland
+
+# ==================== Malta ====================
+restaurant|Valletta|Malta
+cafe|Valletta|Malta
+bar|Valletta|Malta
+fast food|Valletta|Malta
+bakery|Valletta|Malta
+hotel|Valletta|Malta
+
+# ==================== Cyprus ====================
+restaurant|Nicosia|Cyprus
+cafe|Nicosia|Cyprus
+bar|Nicosia|Cyprus
+fast food|Nicosia|Cyprus
+bakery|Nicosia|Cyprus
+hotel|Nicosia|Cyprus
+restaurant|Limassol|Cyprus
+cafe|Limassol|Cyprus
+bar|Limassol|Cyprus
+fast food|Limassol|Cyprus
+bakery|Limassol|Cyprus
+hotel|Limassol|Cyprus

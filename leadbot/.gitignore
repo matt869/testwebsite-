@@ -1,0 +1,16 @@
+.env
+data/*.csv
+data/*.xlsx
+data/.collect_state.json
+data/.collect_free_state.json
+data/.scrape_done.txt
+data/progress.json
+# Run artifacts: log, lock, atomic-write temp, and --restart backups.
+data/run.log
+data/.run.lock
+data/*.tmp
+data/*.bak-*
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/

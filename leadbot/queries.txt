@@ -1,0 +1,7 @@
+# One "{niche} in {city}" search per line.
+# Blank lines and lines starting with # are ignored.
+marketing agency in Austin
+dental clinic in Denver
+plumber in Portland
+law firm in Nashville
+coffee roaster in Seattle
