@@ -1,0 +1,10 @@
+# This repository's root is the user's HOME directory, so a stray `git add -A`
+# would stage SSH keys, browser profiles, registry hives and more.
+#
+# Strategy: ignore everything by default, then explicitly allow the few paths
+# that are meant to be tracked. To add a new project, append a `!/name/` line.
+
+/*
+
+!.gitignore
+!/leadbot/

@@ -30,3 +30,11 @@ def test_skips_rows_without_email():
         {"business_name": "Y", "domain": "y.com"},  # no email key at all
     ]
     assert build_outreach_rows(leads, {}) == []
+
+
+def test_preserves_prior_note_and_status_case_insensitively():
+    leads = [{"email": "John@Foo.com", "business_name": "Foo", "domain": "foo.com"}]
+    prior = {"john@foo.com": {"personalization_note": "loved their blog", "status": "sent"}}
+    rows = build_outreach_rows(leads, prior)
+    assert rows[0]["personalization_note"] == "loved their blog"
+    assert rows[0]["status"] == "sent"

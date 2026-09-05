@@ -1,15 +1,31 @@
 .env
+# Never commit service-account / API credentials. The real key lives outside the
+# repo (see sync_sheets.py); these rules are a backstop if one is copied in.
+*service-account*.json
+*credentials*.json
+gcp-*.json
+secrets/
 data/*.csv
 data/*.xlsx
 data/.collect_state.json
 data/.collect_free_state.json
 data/.scrape_done.txt
 data/progress.json
-# Run artifacts: log, lock, atomic-write temp, and --restart backups.
-data/run.log
-data/.run.lock
+# Run artifacts: logs, locks, atomic-write temps, and --restart backups.
+# Globs, not exact names: the supervisor/watchdog add their own logs and the
+# single-run lock is named per output file (.leads3_part4.csv.run.lock), so
+# listing individual filenames silently left new ones untracked-but-visible.
+data/*.log
+data/run.out
+data/run.err
+data/*.run.lock
+data/.*.run.lock
 data/*.tmp
 data/*.bak-*
+data/.verify_backup/
+# Local scratch: searches.txt backups from each expansion, test output.
+searches.txt.bak*
+pytest_results.txt
 __pycache__/
 *.pyc
 .venv/

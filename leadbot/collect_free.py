@@ -113,7 +113,11 @@ def collect_pages(
                 "  fetch failed or disallowed for %s (page %d); stopping this search",
                 source.name, page,
             )
-            break
+            # If we never fetched anything, propagate the failure (None) so the
+            # caller leaves the search for a later run instead of marking it done
+            # — a transient block must not silently skip a whole city. If earlier
+            # pages did come back, keep those.
+            return pairs if pairs else None
         if not cards:
             break  # ran past the last page of results (or page 1 was empty)
         log.info("    page %d: %d listings with a website", page, len(cards))
@@ -169,6 +173,16 @@ def main() -> None:
             except Exception as exc:  # never let one bad search kill the run
                 log.error("  error on %s | %s | %s: %s", niche, city, state, exc)
                 pairs = []
+
+            if pairs is None:
+                # Fetch failed (e.g. every Overpass mirror rate-limited us).
+                # Leave the search UNMARKED so a later run retries it, rather
+                # than recording it done and skipping the city forever.
+                log.warning(
+                    "  fetch failed for '%s | %s | %s' (rate-limited/unavailable); "
+                    "will retry on a later run", niche, city, state,
+                )
+                continue
 
             if not pairs:
                 log.warning(

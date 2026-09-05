@@ -96,8 +96,8 @@ def make_session(
 
     session = requests.Session()
     # Roomy pools so concurrent workers scraping many different hosts don't
-    # starve each other for connections.
-    adapter = HTTPAdapter(max_retries=retry, pool_connections=32, pool_maxsize=32)
+    # starve each other for connections (sized for the 32-worker default).
+    adapter = HTTPAdapter(max_retries=retry, pool_connections=64, pool_maxsize=64)
     session.mount("https://", adapter)
     session.mount("http://", adapter)
     return session
@@ -120,7 +120,10 @@ def normalize_domain(url_or_host: str) -> str:
 def read_csv_rows(path: Path) -> list[dict]:
     if not path.exists():
         return []
-    with path.open("r", encoding="utf-8", newline="") as fh:
+    # utf-8-sig: transparently strips the BOM Excel prepends when a user opens
+    # and re-saves the CSV; a BOM'd header otherwise mangles the first column
+    # name and silently breaks resume/de-dup.
+    with path.open("r", encoding="utf-8-sig", newline="") as fh:
         return list(csv.DictReader(fh))
 
 

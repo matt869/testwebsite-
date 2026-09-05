@@ -6,14 +6,26 @@ No network: a stub session serves the responses.
 """
 import requests
 
-from web import TIMEOUT, USER_AGENT, fetch, robots_allows
+from web import MAX_HTML_BYTES, TIMEOUT, USER_AGENT, fetch, robots_allows
 
 
 class StubResp:
-    def __init__(self, text="", status=200, ctype="text/html"):
+    def __init__(self, text="", status=200, ctype="text/html", chunks=None):
         self.text = text
         self.status_code = status
         self.headers = {"Content-Type": ctype}
+        self.encoding = "utf-8"
+        self.chunks = chunks  # explicit byte chunks; overrides text when given
+        self.closed = False
+
+    def iter_content(self, chunk_size=None):
+        if self.chunks is not None:
+            yield from self.chunks
+        else:
+            yield self.text.encode("utf-8")
+
+    def close(self):
+        self.closed = True
 
 
 class StubSession:
@@ -71,3 +83,22 @@ class TestFetch:
     def test_returns_none_on_request_exception(self):
         session = StubSession(raise_exc=requests.Timeout("slow"))
         assert fetch(session, "https://example.com") is None
+
+    def test_caps_endless_body_instead_of_hanging(self):
+        # A tarpit that streams forever must not pin the worker: fetch stops
+        # at MAX_HTML_BYTES and returns what it has.
+        def endless():
+            while True:
+                yield b"x" * 65536
+        resp = StubResp(ctype="text/html", chunks=endless())
+        session = StubSession(resp)
+        html = fetch(session, "https://tarpit.example")
+        assert html is not None
+        assert len(html) <= MAX_HTML_BYTES + 65536
+        assert resp.closed  # connection released, not left dangling
+
+    def test_always_closes_the_response(self):
+        resp = StubResp("nope", status=500)
+        session = StubSession(resp)
+        assert fetch(session, "https://example.com") is None
+        assert resp.closed
